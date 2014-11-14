@@ -24,7 +24,7 @@ The default settings can be changed, of course. For all options, you can run:
 `$ make -C ngs-java`  
 `$ make -C ngs-python` _# (optional)_
 
-6. If you are installing **ngs-python** and have not yet installed **ncbi-vdb**, you should build and install it now.
+6. If you are installing **ngs-python** and have not yet installed **ncbi-vdb**, you should build and install it now. **See: [https://github.com/ncbi/ncbi-vdb/wiki/Building-and-Installing-from-Source](https://github.com/ncbi/ncbi-vdb/wiki/Building-and-Installing-from-Source)**
 
 7. Become root:  
 `$ su`  
