@@ -1,0 +1,43 @@
+## Quick instructions for building and installing ngs from source.
+
+1. Create an **ncbi** source directory if needed.  
+While this is not strictly required, our configuration scripts will benefit by being able to locate related projects without asking for explicit paths:  
+`$ mkdir ncbi`
+
+2. Check out the sources:  
+`$ cd ncbi`  
+`$ git clone https://github.com/ncbi/ngs.git`
+
+3. If you are interested in **ngs-python** support, you should also check out **ncbi-vdb**:  
+`$ git clone https://github.com/ncbi/ncbi-vdb.git`  
+Otherwise, skip steps below that refer to _ngs-python_.
+
+4. Configure the build:  
+`$ cd ngs`  
+`$ ./configure`  
+By default, configure will select a build-output directory under your `$HOME` and will install under `/usr/local/ngs` on Linux.  
+The default settings can be changed, of course. For all options, you can run:  
+`$ ./configure --help`
+
+5. Make each of the sub-projects:  
+`$ make -C ngs-sdk`  
+`$ make -C ngs-java`  
+`$ make -C ngs-python` _# (optional)_
+
+6. If you are installing **ngs-python** and have not yet installed **ncbi-vdb**, you should build and install it now.
+
+7. Become root:  
+`$ su`  
+`<enter-root-password>`
+
+8. Install each of the sub-projects:  
+`# make -C ngs-sdk install`  
+`# make -C ngs-java install`  
+`# make -C ngs-python install` _# (optional)_
+
+9. Exit root shell:  
+`# exit`
+
+At this point, the installation should be complete, although you will probably have to login again before all changes take place. If the installation is successful, you should find library code installed and an update to shell variables _(only AFTER logging in again)_. To verify update of your environment:  
+`$ echo $LD_LIBRARY_PATH`  # _should now have the path to your installed ngs libraries_  
+`$ echo $CLASSPATH`        # _should now have the path to your installed ngs jar_
