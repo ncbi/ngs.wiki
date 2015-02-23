@@ -4,7 +4,5 @@ _NGS_ is a new, domain-specific API for accessing reads, alignments and pileups 
 
 The API is currently expressed in C++, Java and Python languages. The design makes it possible to maintain a high degree of similarity between the code in one language and code in another - especially between C++ and Java.
 
-## NOTICE:
-Our ngs engine within _ncbi-vdb_ is currently missing support for pileup. This will be addressed in the next release.
-
-The current version of the NGS interface is 1.0.2. With version 1.1 we will have support for pileup. The code that implements pileup in the NCBI engine is complete and in test, and will be released within the upcoming days.
+## UPDATE:
+Our ngs engine within _ncbi-vdb_ now provides full support for pileup functions as of version 2.4.5. We have also made some modifications to the pileup APIs, and as a result, the new version for NGS is 1.1.
