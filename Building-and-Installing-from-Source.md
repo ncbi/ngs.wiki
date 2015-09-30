@@ -26,17 +26,10 @@ The default settings can be changed, of course. For all options, you can run:
 
 6. If you are installing **ngs-python** and have not yet installed **ncbi-vdb**, you should build and install it now. **See: [https://github.com/ncbi/ncbi-vdb/wiki/Building-and-Installing-from-Source](https://github.com/ncbi/ncbi-vdb/wiki/Building-and-Installing-from-Source)**
 
-7. Become root:  
-`$ su`  
-`<enter-root-password>`
-
-8. Install each of the sub-projects:  
-`# make -C ngs-sdk install`  
-`# make -C ngs-java install`  
-`# make -C ngs-python install` _# (optional)_
-
-9. Exit root shell:  
-`# exit`
+7. Install each of the sub-projects (you may be asked for an admin password):  
+`$ sudo make -C ngs-sdk install`  
+`$ sudo make -C ngs-java install`  
+`$ sudo make -C ngs-python install` _# (optional)_
 
 At this point, the installation should be complete, although you will probably have to login again before all changes take place. If the installation is successful, you should find library code installed and an update to shell variables _(only AFTER logging in again)_. To verify update of your environment:  
 `$ echo $LD_LIBRARY_PATH`  # _should now have the path to your installed ngs libraries_  
