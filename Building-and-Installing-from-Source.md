@@ -34,3 +34,5 @@ The default settings can be changed, of course. For all options, you can run:
 At this point, the installation should be complete, although you will probably have to login again before all changes take place. If the installation is successful, you should find library code installed and an update to shell variables _(only AFTER logging in again)_. To verify update of your environment:  
 `$ echo $LD_LIBRARY_PATH`  # _should now have the path to your installed ngs libraries_  
 `$ echo $CLASSPATH`        # _should now have the path to your installed ngs jar_
+
+Some users have experienced difficulties: see [Issue #1](https://github.com/ncbi/ngs/issues/1)
