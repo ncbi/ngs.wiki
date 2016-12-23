@@ -24,6 +24,8 @@ The default settings can be changed, of course. For all options, you can run:
 `$ make -C ngs-java`  
 `$ make -C ngs-python` _# (optional)_
 
+**NB** - the sub-project `ngs-bam` has been deprecated and was not configured by step 4.
+
 6. If you are installing **ngs-python** and have not yet installed **ncbi-vdb**, you should build and install it now. **See: [https://github.com/ncbi/ncbi-vdb/wiki/Building-and-Installing-from-Source](https://github.com/ncbi/ncbi-vdb/wiki/Building-and-Installing-from-Source)**
 
 7. Install each of the sub-projects (you may be asked for an admin password):  
