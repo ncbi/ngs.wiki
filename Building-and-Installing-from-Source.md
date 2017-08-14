@@ -1,5 +1,7 @@
 ## Quick instructions for building and installing ngs from source.
 
+**Please note** - the `ngs` API was designed as a front-end to one or more back-end "engines" that provide an implementation for a particular technology. The engine that provides SRA technology is contained within the `ncbi-vdb` library (https://github.com/ncbi/ncbi-vdb/). A library is needed for complete functionality.
+
 1. Create an **ncbi** source directory if needed.  
 While this is not strictly required, our configuration scripts will benefit by being able to locate related projects without asking for explicit paths:  
 `$ mkdir ncbi`
