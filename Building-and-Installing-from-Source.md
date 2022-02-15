@@ -1,3 +1,7 @@
+## ANNOUNCEMENTS:
+
+### This repository is now frozen. The NGS project has moved to https://github.com/ncbi/sra-tools/ngs. See the full announcement on (https://github.com/ncbi/ngs).
+
 ## Quick instructions for building and installing ngs from source.
 
 **Please note** - the `ngs` API was designed as a front-end to one or more back-end "engines" that provide an implementation for a particular technology. The engine that provides SRA technology is contained within the `ncbi-vdb` library (https://github.com/ncbi/ncbi-vdb/). A library is needed for complete functionality.
